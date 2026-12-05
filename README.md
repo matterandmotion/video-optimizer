@@ -4,6 +4,8 @@ Make videos small and web-ready, in the browser. Files are processed on your dev
 
 **https://video-optimizer.matterandmotion.studio**
 
+To have a coding agent do this for you in a website project, use [wivo](https://github.com/matterandmotion/wivo). It's a command-line tool and agent skill with the same engine and settings as this site, so your agent makes the same MP4s, plus a poster and `<video>` markup for each.
+
 Work in progress: the engine is done, the app comes next. For now the page tries the engine on one video at a time.
 
 ## Development
