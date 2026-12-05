@@ -19,6 +19,7 @@
     type Use,
   } from './lib/plan'
   import Select from './ui/Select.svelte'
+  import SourceLink from './ui/SourceLink.svelte'
 
   // One engine encodes; the other reads files, so it never waits for an encode.
   const engine = new Engine({ name: 'encoder', threads: ENCODE_THREADS, recycleAbove: 512 << 20 })
@@ -260,13 +261,14 @@
   </main>
 
   <footer class="mt-auto flex flex-wrap justify-between gap-x-6 gap-y-1 pt-10 text-sm {muted}">
-    <p>Files are processed on this device and never uploaded.</p>
-    {#if info}
-      <p>
+    <p>
+      Files are processed on this device and never uploaded.
+      {#if info}
         {info.threads === 'multi'
           ? 'Multi-threaded.'
           : 'Using one thread: encoding will be slower.'}
-      </p>
-    {/if}
+      {/if}
+    </p>
+    <SourceLink />
   </footer>
 </div>
